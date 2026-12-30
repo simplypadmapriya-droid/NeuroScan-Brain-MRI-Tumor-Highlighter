@@ -1,0 +1,23 @@
+
+# Dataset and patient-related files
+dataset/
+dataset_splits.csv
+*.tif
+*.tiff
+
+# Generated outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Large trained model - temporarily excluded
+neuroscan_model.pkl
+
+# Secrets
+.env
